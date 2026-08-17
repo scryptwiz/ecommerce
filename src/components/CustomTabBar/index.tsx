@@ -9,7 +9,7 @@ export function CustomTabBar({
 }: CustomTabBarProps) {
   return (
     <View className="absolute bottom-10 left-5 right-5">
-      <View className="flex-row bg-white rounded-full p-2 shadow-lg items-center justify-between border border-gray-100">
+      <View className="flex-row bg-white rounded-full p-2 shadow-md items-center justify-between border border-gray-100">
         {state.routes.map((route, index) => (
           <TabItem
             key={route.key}
