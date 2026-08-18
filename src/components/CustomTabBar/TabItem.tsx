@@ -1,3 +1,4 @@
+import { colors } from "@/constant/colors";
 import { Image } from "expo-image";
 import { useEffect } from "react";
 import { Pressable } from "react-native";
@@ -81,7 +82,7 @@ export function TabItem({
         >
           <Image
             source={IconSource}
-            style={{ width: 22, height: 22, tintColor: "#1A1A1A" }}
+            style={{ width: 22, height: 22, tintColor: colors.appBlack }}
             contentFit="contain"
           />
         </Animated.View>
