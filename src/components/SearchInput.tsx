@@ -26,8 +26,7 @@ export default function SearchInput() {
       <TextInput
         placeholder="what are you looking for?"
         placeholderTextColor={colors.placeholder}
-        className="flex-1 mx-3 text-appBlack"
-        style={{ fontFamily: "SpaceGrotesk" }}
+        className="flex-1 mx-3 text-appBlack font-sans"
       />
 
       {/* Divider */}

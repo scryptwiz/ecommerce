@@ -89,7 +89,7 @@ export function TabItem({
         <Animated.Text
           style={[textStyle, { overflow: "hidden" }]}
           numberOfLines={1}
-          className="font-semibold text-appBlack text-base"
+          className="font-sans-medium text-appBlack text-base"
         >
           {descriptors[route.key]?.options?.title ?? route.name}
         </Animated.Text>

@@ -19,7 +19,11 @@ module.exports = {
         divider: "#E0E0E0",
       },
       fontFamily: {
-        sans: ["SpaceGrotesk", "sans-serif"],
+        sans: ["SpaceGrotesk_400Regular", "sans-serif"],
+        "sans-light": ["SpaceGrotesk_300Light", "sans-serif"],
+        "sans-medium": ["SpaceGrotesk_500Medium", "sans-serif"],
+        "sans-semibold": ["SpaceGrotesk_600SemiBold", "sans-serif"],
+        "sans-bold": ["SpaceGrotesk_700Bold", "sans-serif"],
       },
     },
   },

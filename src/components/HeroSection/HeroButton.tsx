@@ -12,9 +12,7 @@ export default function HeroButton({ label, onPress }: HeroButtonProps) {
       onPress={onPress}
       className="flex-row items-center self-start bg-appBlack rounded-full pl-6 pr-1 py-1 gap-3"
     >
-      <Text className="text-white text-base font-semibold font-sans">
-        {label}
-      </Text>
+      <Text className="text-white text-lg font-sans-semibold">{label}</Text>
       {/* Arrow circle */}
       <View className="bg-white items-center justify-center w-10 h-10 rounded-full">
         <Feather name="arrow-up-right" size={18} color="#1A1A1A" />
